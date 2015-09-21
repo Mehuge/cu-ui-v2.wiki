@@ -14,6 +14,8 @@ Notes:
 
 The script assumes the following are already installed:-
  
-node
-npm
-git
+    node
+    npm
+    git
+    npm install -g typescript@next
+    npm install -g tsd
